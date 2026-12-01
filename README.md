@@ -3,3 +3,4 @@ README каждого домашнего задания находится в п
 
 - ДЗ1 - https://github.com/kooooozh/HSE_Time_Series/tree/main/hw1
 - ДЗ2 - https://github.com/kooooozh/HSE_Time_Series/tree/main/hw2
+- ДЗ3 - https://github.com/kooooozh/HSE_Time_Series/tree/main/hw3
